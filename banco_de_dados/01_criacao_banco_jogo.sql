@@ -27,21 +27,11 @@ CREATE TABLE aluno (
     ra VARCHAR(20) NOT NULL
 );
 
--- professor - tipo de usuário que possui informações proprias
-CREATE TABLE professor (
-	id_professor INT PRIMARY KEY,
-    FOREIGN KEY (id_professor) REFERENCES usuario(id)
-);
-
--- coordenador - tipo de usuário que possui informações proprias
-CREATE TABLE coordenador (
-	id_coordenador INT PRIMARY KEY,
-    FOREIGN KEY (id_coordenador) REFERENCES usuario(id)
-);
 
 -- turma - tabela que guardará informaçoes da turma 
 CREATE TABLE turma  (
     id INT PRIMARY KEY,
+    id_professor INT,
     serie VARCHAR(6),
     turma 	varchar(1),
 	qtde_aluno SMALLINT,
@@ -53,7 +43,8 @@ CREATE TABLE turma  (
     data_exclusao TIMESTAMP NULL,
     media_acerto DECIMAL(5, 2),
     media_erro DECIMAL(5, 2),
-    total_questao SMALLINT
+    total_questao SMALLINT,
+     FOREIGN KEY (id_professor) REFERENCES usuario(id)
 );
 
 -- CONTEÚDO DO JOGO
