@@ -46,3 +46,28 @@ Usuário: admin
 Senha: 1234
 
 ## Instalacao do backend
+
+```bash
+py -m venv venv
+```
+
+```bash
+(Set-ExecutionPolicy -Scope Process -ExecutionPolicy RemoteSigned)
+```
+
+```bash
+.\venv\Scripts\activate
+```
+
+```bash
+pip install -r requirements.txt
+```
+
+## Executar
+
+```bash
+uvicorn main:app --reload
+```
+
+Usuário: coord@cps.sp.gov.br
+Senha: 123456
