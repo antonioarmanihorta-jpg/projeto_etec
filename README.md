@@ -39,7 +39,7 @@ pip install -r requirements.txt
 ## Executar
 
 ```bash
-python -m app.main
+python -m src.main
 ```
 
 Usuário: admin
@@ -71,3 +71,10 @@ uvicorn main:app --reload
 
 Usuário: coord@cps.sp.gov.br
 Senha: 123456
+
+## Banco de Dados
+
+Popular banco de dados
+```bash
+python backend/seed_db.py
+```
