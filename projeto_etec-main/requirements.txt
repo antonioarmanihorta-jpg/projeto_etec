@@ -1,0 +1,8 @@
+nicegui==3.10.0
+fastapi
+python-dotenv
+SQLAlchemy
+uvicorn
+pyjwt
+pymysql
+requests
